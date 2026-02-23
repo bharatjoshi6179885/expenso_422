@@ -38,9 +38,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: ChartPage(),
-      /*initialRoute: AppRoutes.splash,
-      routes: AppRoutes.mRoutes(),*/
+     initialRoute: AppRoutes.splash,
+      routes: AppRoutes.mRoutes(),
     );
   }
 }
+///ChartPage(),

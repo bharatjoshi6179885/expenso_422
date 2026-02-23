@@ -258,7 +258,7 @@ class _NavHomePageState extends State<NavHomePage> {
                 ),
               ],
             )
-                : Center(child: Text('No Expenses yet!!'));
+                : Center(child: Text('No Expenses yett!!'));
           }
 
           return Container();
